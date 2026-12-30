@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Tahoma, 'Segoe UI', sans-serif;
+}
+
+body {
+  overflow: hidden;
+  background: #9cc5e2;
+}
+
+#canvas-container {
+  width: 100vw;
+  height: 100vh;
+}
+
+#ui-panel {
+  position: fixed;
+  top: 14px;
+  right: 14px;
+  width: 290px;
+  max-height: calc(100vh - 28px);
+  overflow-y: auto;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(8px);
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.18);
+  color: #0f172a;
+  z-index: 20;
+}
+
+#ui-panel h2 {
+  font-size: 15px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background: #1e293b;
+  color: #fff;
+  font-size: 13px;
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+.btn.primary {
+  background: #1d4ed8;
+  border-color: #1e40af;
+}
+
+#import-log {
+  font-size: 11.5px;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.search-box {
+  display: flex;
+  gap: 6px;
+}
+
+#search-input {
+  flex: 1;
+  padding: 7px 9px;
+  border: 1px solid #94a3b8;
+  border-radius: 7px;
+  font-size: 12px;
+}
+
+#search-btn {
+  padding: 7px 12px;
+  border: none;
+  border-radius: 7px;
+  background: #dc2626;
+  color: #fff;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+#search-status {
+  margin-top: 8px;
+  font-size: 12.5px;
+  font-weight: bold;
+  line-height: 1.5;
+}
+
+.detail-line,
+#commodity-status,
+#booking-status,
+#entry-date-status,
+#entry-time-status {
+  margin-top: 4px;
+  font-size: 12px;
+  color: #0f172a;
+  line-height: 1.6;
+  word-break: break-word;
+}
+
+.btn-group {
+  display: flex;
+  gap: 6px;
+  margin-top: 10px;
+  margin-bottom: 6px;
+}
+
+.btn-group button {
+  flex: 1;
+  padding: 7px 6px;
+  font-size: 11.5px;
+  border-radius: 7px;
+  border: 1px solid #475569;
+  background: #e2e8f0;
+  color: #0f172a;
+  cursor: pointer;
+}
+
+.btn-group button.active {
+  background: #0f172a;
+  color: #fff;
+}
+
+.legend {
+  list-style: none;
+  margin-top: 10px;
+  font-size: 12px;
+}
+
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 4px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid #334155;
+  display: inline-block;
+}
+
+.help {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid #cbd5e1;
+  font-size: 11px;
+  color: #475569;
+  line-height: 1.6;
+}
