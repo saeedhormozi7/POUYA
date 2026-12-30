@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>شبیه‌ساز سه‌بعدی پایانه کانتینری</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+</head>
+<body>
+  <div id="canvas-container"></div>
+
+  <aside id="ui-panel">
+    <h2>پایانه کانتینری (ظرفیت: ۲۸۸۰)</h2>
+
+    <div class="stat-row">
+      <span>چیده شده در یارد:</span>
+      <strong id="total-count">0 / ۲۸۸۰</strong>
+    </div>
+
+    <label for="excel-input" class="btn primary">آپلود فایل اکسل (.csv / .xls / .xlsx)</label>
+    <input id="excel-input" type="file" accept=".csv,.xls,.xlsx" hidden />
+    <div id="import-log"></div>
+
+    <div class="search-box">
+      <input id="search-input" type="text" placeholder="شماره کانتینر (مثلاً APHU624393-5)" />
+      <button id="search-btn" type="button">جستجو</button>
+    </div>
+    <div id="search-status"></div>
+    <div id="commodity-status" class="detail-line"></div>
+    <div id="booking-status" class="detail-line"></div>
+    <div id="entry-date-status" class="detail-line"></div>
+    <div id="entry-time-status" class="detail-line"></div>
+
+    <div class="btn-group">
+      <button id="mode-orbit" type="button" class="active">نمای هوایی / آزاد</button>
+      <button id="mode-worker" type="button">حالت آدمک (ثابت)</button>
+    </div>
+    <button id="reset-cam" type="button" class="btn">بازگشت به نما (R)</button>
+
+    <ul class="legend">
+      <li><span class="dot" style="background:#ffd84d"></span>پتروشیمی مهاباد (زرد روشن)</li>
+      <li><span class="dot" style="background:#4ade80"></span>پلیمر کرمانشاه (سبز روشن)</li>
+      <li><span class="dot" style="background:#60a5fa"></span>پتروشیمی لرستان (آبی روشن)</li>
+      <li><span class="dot" style="background:#a78bfa"></span>پتروشیمی کردستان (بنفش روشن)</li>
+      <li><span class="dot" style="background:#f8fafc"></span>پتروشیمی میاندوآب (سفید روشن)</li>
+    </ul>
+
+    <div class="help">
+      <strong>کنترل کیبورد:</strong><br />
+      حرکت: WASD یا جهت‌نما | زوم: Q / E<br />
+      در حالت آدمک: موس را بکشید تا نگاهتان بچرخد.
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
